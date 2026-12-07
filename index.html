@@ -161,7 +161,7 @@
   }
   .resena-historica strong { color: #fff; }
 
-  /* Foto institucional */
+  /* Foto institucional principal */
   .foto-institucional{
     margin-top:34px;
     background:#dfe6ee; border:2px dashed var(--borde);
@@ -172,6 +172,23 @@
     font-size:14px; padding:20px;
   }
   .foto-institucional img{ width:100%; height:100%; object-fit:cover; }
+
+  /* Galería de 5 fotos adicionales */
+  .galeria-institucional {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+  }
+  .foto-item {
+    background:#dfe6ee; border:2px dashed var(--borde);
+    border-radius:var(--radio); overflow:hidden;
+    aspect-ratio: 4/3;
+    display:flex; align-items:center; justify-content:center;
+    text-align:center; color:var(--texto-suave);
+    font-size:13px; padding:15px;
+  }
+  .foto-item img{ width:100%; height:100%; object-fit:cover; }
 
   /* ---------------- SECCIONES ---------------- */
   section{ padding-block:52px; }
@@ -407,11 +424,45 @@
   </div>
 
   <div class="contenedor">
-    <!-- FOTOGRAFÍA INSTITUCIONAL (IMAGEN 2) -->
+    <!-- FOTOGRAFÍA INSTITUCIONAL PRINCIPAL (IMAGEN 2) -->
     <div class="foto-institucional">
       <img src="assets/img/foto-institucional.jpg"
            alt="Fotografía institucional del Club Deportivo Especializado Formativo Mejía"
            onerror="this.style.display='none'; this.parentNode.innerHTML='Fotografía institucional — reemplazar el archivo assets/img/foto-institucional.jpg';">
+    </div>
+
+    <!-- GALERÍA DE 5 FOTOGRAFÍAS ADICIONALES -->
+    <div class="galeria-institucional">
+      <!-- Recuadro 1 -->
+      <div class="foto-item">
+        <img src="assets/img/foto-1.jpg"
+             alt="Galería institucional 1"
+             onerror="this.style.display='none'; this.parentNode.innerHTML='Fotografía 1 — [Breve descripción]';">
+      </div>
+      <!-- Recuadro 2 -->
+      <div class="foto-item">
+        <img src="assets/img/foto-2.jpg"
+             alt="Galería institucional 2"
+             onerror="this.style.display='none'; this.parentNode.innerHTML='Fotografía 2 — [Breve descripción]';">
+      </div>
+      <!-- Recuadro 3 -->
+      <div class="foto-item">
+        <img src="assets/img/foto-3.jpg"
+             alt="Galería institucional 3"
+             onerror="this.style.display='none'; this.parentNode.innerHTML='Fotografía 3 — [Breve descripción]';">
+      </div>
+      <!-- Recuadro 4 -->
+      <div class="foto-item">
+        <img src="assets/img/foto-4.jpg"
+             alt="Galería institucional 4"
+             onerror="this.style.display='none'; this.parentNode.innerHTML='Fotografía 4 — [Breve descripción]';">
+      </div>
+      <!-- Recuadro 5 -->
+      <div class="foto-item">
+        <img src="assets/img/foto-5.jpg"
+             alt="Galería institucional 5"
+             onerror="this.style.display='none'; this.parentNode.innerHTML='Fotografía 5 — [Breve descripción]';">
+      </div>
     </div>
   </div>
 </section>
