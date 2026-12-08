@@ -318,6 +318,36 @@
   .dato a{ text-decoration:none; font-weight:600; }
   .dato a:hover{ text-decoration:underline; }
 
+  /* NUEVO: Estilo para la tarjeta de dirección con imagen */
+  .dato-direccion {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .dato-direccion-texto {
+    font-size: 15.5px;
+    color: var(--texto);
+  }
+  .dato-direccion-imagen {
+    width: 100%;
+    height: 120px; /* Altura pequeña para la foto de la sede */
+    background: #dfe6ee;
+    border: 1px dashed var(--borde);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--texto-suave);
+    font-size: 11px;
+    overflow: hidden;
+  }
+  .dato-direccion-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
   /* ---------------- PIE ---------------- */
   footer{
     background:#2a080b; color:rgba(255,255,255,.8);
@@ -852,9 +882,21 @@
 
     <div class="contacto-grid">
 
-      <div class="dato">
-        <h3>Dirección de la sede social</h3>
-        <p class="celda-vacia">[Calle principal y número, sector, Machachi, cantón Mejía, Pichincha, Ecuador]</p>
+      <!-- NUEVA TARJETA DE DIRECCIÓN CON IMAGEN -->
+      <div class="dato dato-direccion">
+        <div>
+          <h3>Dirección de la sede social</h3>
+          <p class="dato-direccion-texto">
+            Calles Sucre y Colombia (esquina),<br>
+            barrio La Pólvora, Machachi,<br>
+            Cantón Mejía, Pichincha, Ecuador.
+          </p>
+        </div>
+        <div class="dato-direccion-imagen">
+          <img src="assets/img/sede.jpg"
+               alt="Fotografía de la sede social del Club Mejía"
+               onerror="this.style.display='none'; this.parentNode.innerHTML='Fotografía de la sede — reemplazar assets/img/sede.jpg';">
+        </div>
       </div>
 
       <div class="dato">
